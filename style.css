@@ -1,0 +1,168 @@
+/* BASE */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f4f6f8;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* MAIN LAYOUT */
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT PANEL */
+.left-panel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 620px;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  margin: 0 0 4px;
+  font-size: 26px;
+  color: #202124;
+}
+
+p {
+  margin: 0 0 18px;
+  color: #5f6368;
+  font-size: 14px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+textarea,
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #dadce0;
+  font-size: 14px;
+}
+
+textarea {
+  height: 140px;
+  resize: vertical;
+}
+
+textarea:focus,
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #1a73e8;
+}
+
+.or {
+  text-align: center;
+  margin: 16px 0;
+  color: #5f6368;
+  font-weight: 500;
+}
+
+/* BUTTONS */
+button {
+  margin-top: 14px;
+  width: 100%;
+  padding: 12px;
+  background: #1a73e8;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1558b0;
+}
+
+.history-btn {
+  background: #333;
+}
+
+/* OUTPUT */
+#output {
+  margin-top: 20px;
+  padding: 14px;
+  background: #f1f3f4;
+  border-radius: 10px;
+  font-size: 14px;
+  max-height: 220px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+}
+
+/* HISTORY PANEL */
+.history-panel {
+  width: 360px;
+  max-width: 40%;
+  background: #f8f9fa;
+  padding: 20px;
+  border-left: 1px solid #ddd;
+  overflow-y: auto;
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.clear-btn {
+  background: #e53935;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* HISTORY ITEMS */
+#history {
+  margin-top: 10px;
+}
+
+.history-card {
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.history-card small {
+  color: #666;
+}
+
+/* UTIL */
+.hidden {
+  display: none;
+}
+#output ul {
+  padding-left: 20px;
+}
+
+#output li {
+  margin-bottom: 8px;
+}

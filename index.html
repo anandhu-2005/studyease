@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>StudyEase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+  <!-- LEFT PANEL -->
+  <div class="left-panel">
+
+    <div class="card">
+      <h2>📘 StudyEase</h2>
+      <p>AI Study Material Simplifier</p>
+
+      <label>Paste Study Content</label>
+      <textarea id="inputText" placeholder="Paste text here..."></textarea>
+
+      <div class="or">OR</div>
+
+      <label>Upload PDF</label>
+      <input type="file" id="pdfUpload" accept="application/pdf">
+
+      <select id="mode">
+        <option value="summary">Short Summary</option>
+        <option value="bullets">Bullet Points</option>
+        <option value="exam">Exam-Oriented Notes</option>
+      </select>
+
+      <button onclick="simplify()">Simplify</button>
+      <button class="history-btn" onclick="toggleHistory()">📜 History</button>
+
+      <div id="output"></div>
+
+      <button onclick="downloadPDF()">⬇️ Download as PDF</button>
+    </div>
+
+  </div>
+
+  <!-- RIGHT HISTORY PANEL -->
+  <div id="historyPanel" class="history-panel hidden">
+
+    <div class="history-header">
+      <h3>📜 Previous Simplifications</h3>
+      <button class="clear-btn" onclick="clearHistory()">🗑 Clear</button>
+    </div>
+
+    <div id="history"></div>
+
+  </div>
+
+</div>
+
+<!-- Libraries -->
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+<!-- Firebase -->
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-analytics.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyB4zVLFDX3hBmvDcS9WHsL4GiPajFi94hw",
+    authDomain: "ai-notes-simplifier.firebaseapp.com",
+    projectId: "ai-notes-simplifier",
+    storageBucket: "ai-notes-simplifier.firebasestorage.app",
+    messagingSenderId: "982763646868",
+    appId: "1:982763646868:web:4edf1309b231c9325ee981",
+    measurementId: "G-N7V2QX5NZC"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  getAnalytics(app);
+</script>
+
+</body>
+</html>
