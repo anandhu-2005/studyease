@@ -63,7 +63,7 @@ output.innerText = "⏳ Simplifying content...";
   }
 
   try {
-    const response = await fetch("http://localhost:3000/simplify", {
+    const response = await fetch("https://studyease-backend.onrender.com/simplify", {
       method: "POST",
       headers: {
         "Content-Type": "application/json; charset=UTF-8"
@@ -110,7 +110,7 @@ output.innerText = "⏳ Simplifying content...";
 async function loadHistory() {
   const historyDiv = document.getElementById("history");
 
-  const res = await fetch("http://localhost:3000/history");
+  const res = await fetch("https://studyease-backend.onrender.com/history");
   const data = await res.json();
 
   historyDiv.innerHTML = "";
